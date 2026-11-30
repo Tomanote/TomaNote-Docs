@@ -5,9 +5,7 @@ description: Search your notes instantly by title or content.
 
 The command palette is a **note search** tool: it finds open notes (tabs) by their name or their content, so you can jump to any note in a couple of keystrokes.
 
-<div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder">
-  📸 Screenshot: <code>screenshots/command-palette-open.png</code> — Command palette open with results
-</div>
+![command-palette-open](/screenshots/command-palette-open.png)
 
 ## Open the palette
 

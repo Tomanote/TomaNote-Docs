@@ -73,6 +73,11 @@ export default defineConfig({
               translations: { es: "Vista general de la interfaz" },
             },
             {
+              label: "Mobile app",
+              slug: "guides/mobile-app",
+              translations: { es: "Aplicación móvil" },
+            },
+            {
               label: "Privacy & data",
               slug: "guides/privacy",
               translations: { es: "Privacidad y datos" },
@@ -112,6 +117,17 @@ export default defineConfig({
               label: "Keyboard shortcuts",
               slug: "guides/shortcuts",
               translations: { es: "Atajos de teclado" },
+            },
+          ],
+        },
+        {
+          label: "Help",
+          translations: { es: "Ayuda" },
+          items: [
+            {
+              label: "Backup & restore",
+              slug: "guides/backup-restore",
+              translations: { es: "Copia de seguridad y restauración" },
             },
           ],
         },

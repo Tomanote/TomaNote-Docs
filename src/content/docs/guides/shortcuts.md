@@ -5,9 +5,7 @@ description: All keyboard shortcuts available in TomaNote.
 
 Most of TomaNote can be driven from the keyboard. Press `Alt+/` at any time to open the shortcuts help overlay, or click the **Keyboard shortcuts** button in the left sidebar.
 
-<div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder">
-  📸 Screenshot: <code>screenshots/shortcuts-help.png</code> — Keyboard shortcuts help overlay
-</div>
+![shortcuts-help](/screenshots/shortcuts-help.png)
 
 ## Navigation
 
@@ -39,7 +37,7 @@ Most of TomaNote can be driven from the keyboard. Press `Alt+/` at any time to o
 | `Ctrl+B` | Bold (three-state cycle) |
 | `Ctrl+I` | Italic * |
 | `Ctrl+U` | Underline * |
-| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copy / cut / paste (plain text) |
+| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copy / cut / paste (pastes are cleaned to Markdown) |
 | `Ctrl+Z` / `Ctrl+Y` | Undo / redo |
 | `Tab` | Insert 4 spaces |
 | `Alt+E` | Toggle editor width (default / stretch) |

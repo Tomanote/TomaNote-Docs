@@ -2,33 +2,19 @@
 // src/components/SiteTitle.astro
 import type { Props } from '@astrojs/starlight/props';
 import Default from '@astrojs/starlight/components/SiteTitle.astro';
-import { readFileSync } from "node:fs";
-import { URL } from "node:url";
+// Bundled at build time: the only version source that also exists in the
+// production output (fs paths relative to import.meta.url point into
+// dist/_astro once the site is built).
+import packageJson from '../../package.json';
 
-let appVersion = "";
-
-try {
-  // Version local
-  const devPath = new URL("../../../TomaNote/package.json", import.meta.url);
-  const packageJson = JSON.parse(readFileSync(devPath, "utf-8"));
-  appVersion = packageJson.version ? `v${packageJson.version}` : "";
-} catch (e) {
-  try {
-    // Version in the ORG
-    const prodPath = new URL("../../package.json", import.meta.url);
-    const packageJson = JSON.parse(readFileSync(prodPath, "utf-8"));
-    appVersion = packageJson.version ? `v${packageJson.version}` : "";
-  } catch (err) {
-    appVersion = ""; 
-  }
-}
+const appVersion = packageJson.version ? `v${packageJson.version}` : '';
 ---
 
 <div class="site-title-container">
   {/* Render logo and layout normal from starlight */}
   <Default {...Astro.props} />
   
-  {/* Add version from TAG of Main app */}
+  {/* App version badge, read from package.json */}
   {appVersion && (
     <span class="app-version-badge">
       {appVersion}

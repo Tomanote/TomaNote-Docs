@@ -38,7 +38,7 @@ Press `Ctrl+B` repeatedly (or use the toolbar) to move through the states.
 ## Copy, cut and paste
 
 - `Ctrl+C` copy · `Ctrl+X` cut · `Ctrl+V` paste.
-- Pasting inserts **plain text** and is **undoable** (`Ctrl+Z`).
+- Pasting rich text — from ChatGPT, Gemini or a web page — is cleaned into **Markdown**: the text and its structure survive, while styling, scripts and foreign markup are stripped. Every paste is **undoable** (`Ctrl+Z`).
 
 ## Undo and redo
 

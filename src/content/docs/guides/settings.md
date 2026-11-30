@@ -90,6 +90,4 @@ The Roadmap tab shows the released and planned versions as columns:
 
 Expand each item to read its details. Planned work includes live markdown preview, stylus/pen input, LAN sync and offline preloading. Use **"View full changelog →"** to see the complete change history on GitHub.
 
-<div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder">
-  📸 Screenshot: <code>screenshots/settings-roadmap.png</code> — Roadmap tab
-</div>
+![settings-roadmap](/screenshots/settings-roadmap.png)
