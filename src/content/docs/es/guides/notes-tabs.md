@@ -63,4 +63,3 @@ Todas tus notas y pestañas se guardan automáticamente en el almacenamiento loc
 
 Desde la **v0.5.7**, el indicador de autoguardado funciona con un **bucle de debounce de 5000 ms**: en lugar de cambiar con cada tecla, espera una pausa de 5 segundos en los cambios atómicos del editor antes de informar del estado de guardado. Así el indicador se mantiene fluido y deja de parpadear mientras escribes.
 
-![interface-empty-state](/screenshots/save-status-indicator.png)

@@ -37,7 +37,7 @@ La mayor parte de TomaNote puede controlarse desde el teclado. Pulsa `Alt+/` en 
 | `Ctrl+B`                       | Negrita (ciclo de tres estados)                    |
 | `Ctrl+I`                       | Cursiva *                                          |
 | `Ctrl+U`                       | Subrayado *                                        |
-| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copiar / cortar / pegar (texto plano)              |
+| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copiar / cortar / pegar (lo pegado se limpia a Markdown)              |
 | `Ctrl+Z` / `Ctrl+Y`            | Deshacer / rehacer                                 |
 | `Tab`                          | Insertar 4 espacios                                |
 | `Alt+E`                        | Alternar ancho del editor (por defecto / estirado) |

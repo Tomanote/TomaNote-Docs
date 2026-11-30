@@ -5,9 +5,7 @@ description: Create, rename, pin, reorder and delete notes in TomaNote.
 
 Every note in TomaNote lives in a **tab**, just like browser tabs. This lets you keep several notes open and switch between them without losing your place.
 
-<div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder">
-  📸 Screenshot: <code>screenshots/tabs-strip.png</code> — Tab strip with several open notes
-</div>
+![tabs-strip](/screenshots/tabs-strip.png)
 
 ## Create a note
 
@@ -53,9 +51,7 @@ Deleting is **irreversible**, so TomaNote always asks for confirmation.
 - Press `Alt+Backspace`.
 - Middle-click a tab label.
 
-<div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder">
-  📸 Screenshot: <code>screenshots/tabs-delete-confirm.png</code> — Delete confirmation dialog
-</div>
+![tabs-delete-confirm](/screenshots/tabs-delete-confirm.png)
 
 The confirmation dialog offers **Delete Note** and **Cancel**. Pressing `Esc` also cancels.
 
@@ -67,6 +63,3 @@ All your notes and tabs are saved automatically in the browser's local storage. 
 
 Since **v0.5.7**, the auto-save status indicator runs on a **5000 ms debounce loop**: instead of flipping on every keystroke, it waits for a 5-second pause in atomic editor changes before reporting the save state. This keeps the indicator smooth and stops it from flashing while you're actively typing.
 
-<div class="screenshot-placeholder" role="img" aria-label="Screenshot placeholder">
-  📸 Screenshot: <code>screenshots/save-status-indicator.png</code> — Auto-save status indicator with 5000ms debounce
-</div>

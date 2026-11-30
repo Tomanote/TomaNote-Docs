@@ -38,7 +38,7 @@ Pulsa `Ctrl+B` varias veces (o usa la barra de herramientas) para recorrer los e
 ## Copiar, cortar y pegar
 
 - `Ctrl+C` copiar · `Ctrl+X` cortar · `Ctrl+V` pegar.
-- Pegar inserta **texto plano** y es **deshacible** (`Ctrl+Z`).
+- Pegar texto enriquecido — de ChatGPT, Gemini o una página web — se limpia y queda en **Markdown**: se conservan el texto y su estructura, y se eliminan los estilos, los scripts y el marcado ajeno. Cada pegado es **deshacible** (`Ctrl+Z`).
 
 ## Deshacer y rehacer
 

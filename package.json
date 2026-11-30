@@ -1,7 +1,7 @@
 {
   "name": "tomanote-docs",
   "type": "module",
-  "version": "0.0.1",
+  "version": "0.5.9",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
